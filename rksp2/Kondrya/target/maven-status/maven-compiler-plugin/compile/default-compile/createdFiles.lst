@@ -1,0 +1,6 @@
+ru/rksp/Kondrya/KondryaApplication.class
+ru/rksp/config/RabbitMQConfig.class
+ru/rksp/Kondrya/controller/EventController.class
+ru/rksp/Kondrya/model/Event.class
+ru/rksp/config/JacksonConfig.class
+ru/rksp/Kondrya/service/EventService.class
